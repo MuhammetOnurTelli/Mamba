@@ -2,6 +2,15 @@
 
 Arduino UNO ve HC-06 ile Android telefondan kontrol edilen, 4 motorlu paletli tank robotu.
 
+## Robot Fotoğrafları
+| Üstten | Yandan |
+|--------|--------|
+| ![Üstten görünüm](robot-ust.jpg) | ![Yandan görünüm](robot-yan.jpg) |
+
+| Önden | Çapraz |
+|-------|--------|
+| ![Önden görünüm](robot-on.jpg) | ![Çapraz görünüm](robot-capraz.jpg) |
+
 ## Kullanılan Parçalar
 - Arduino UNO
 - L298N motor sürücü
@@ -53,6 +62,12 @@ Arduino UNO ve HC-06 ile Android telefondan kontrol edilen, 4 motorlu paletli ta
 | L / R | Yerinde sol / sağ dönüş |
 | S | Dur |
 | 0-4 | Hız seviyesi |
+
+## Notlar
+- Yerinde dönüşler (L / R) her zaman tam güçte (255) yapılır, halıda zorlanmamak için.
+- Çapraz hareketlerde yavaş taraf hızın %30'u kadardır.
+- Uygulamadaki hız çubuğu 0-4 arası değer gönderir.
+- Motorlar zorlanınca Bluetooth koparsa Arduino'yu 9V pil yerine lityum pillerden (VIN) beslemek ve motor uçlarına kondansatör eklemek yardımcı olur.
 
 ## Montaj Notları
 - Pleksi parçaların iki yüzündeki koruyucu streç sökülmelidir.

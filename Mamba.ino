@@ -39,7 +39,7 @@ void loop() {
   else if (state == '3') vSpeed = 200;
   else if (state == '4') vSpeed = 255;
 
-  int yavas = vSpeed * 6 / 10;  // dönüşlerde yavaş taraf
+  int yavas = vSpeed * 3 / 10;  // dönüşlerde yavaş taraf
 
   if      (state == 'F') { sol(vSpeed);  sag(vSpeed); }   // ileri
   else if (state == 'B') { sol(-vSpeed); sag(-vSpeed); }  // geri
@@ -47,7 +47,7 @@ void loop() {
   else if (state == 'I') { sol(vSpeed);  sag(yavas); }    // ileri sağ
   else if (state == 'H') { sol(-yavas);  sag(-vSpeed); }  // geri sol
   else if (state == 'J') { sol(-vSpeed); sag(-yavas); }   // geri sağ
-  else if (state == 'L') { sol(-vSpeed); sag(vSpeed); }   // yerinde sol
-  else if (state == 'R') { sol(vSpeed);  sag(-vSpeed); }  // yerinde sağ
+  else if (state == 'L') { sol(-255);    sag(255); }   // yerinde sol
+  else if (state == 'R') { sol(255);     sag(-255); }  // yerinde sağ
   else if (state == 'S') { sol(0);       sag(0); }        // dur
 }
